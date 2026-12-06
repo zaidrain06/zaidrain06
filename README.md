@@ -1,6 +1,6 @@
 ## Hi, I'm Ömer Said Yağmur, you can call me Said 👋
 
-Software and database engineer based in Türkiye. I work mostly with **C#, Python, SQL, C++, Go and Oracle**, and I like digging into database engines, storage internals, and data infrastructure.
+Software and database engineer based in Türkiye. I work mostly with **C#, Python, SQL, C++, Rust, Go and Oracle**, and I like digging into database engines, storage internals, and data infrastructure.
 
 ---
 
@@ -8,10 +8,12 @@ Software and database engineer based in Türkiye. I work mostly with **C#, Pytho
 
 | Project | PR | Contribution |
 | :--- | :--- | :--- |
+| **[zed-industries/zed](https://github.com/zed-industries/zed)** | [#67919](https://github.com/zed-industries/zed/pull/67919) | Send MCP `notifications/cancelled` and clean up pending response handlers on context server request timeout (skipping `initialize` per spec) |
 | **[duckdb/duckdb](https://github.com/duckdb/duckdb)** | [#28563](https://github.com/duckdb/duckdb/pull/28563) | Fix `contains(list_column, '')` returning `true` for lists that do not contain the empty string |
 | **[GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb)** | [#10710](https://github.com/GreptimeTeam/greptimedb/pull/10710) | Retain non-key partition columns across DataFusion DML delete projection and `Deleter::trim_columns` on value-partitioned tables |
 | **[lancedb/lancedb](https://github.com/lancedb/lancedb)** | [#5239](https://github.com/lancedb/lancedb/pull/5239) | Pass `gemini-text` `retrieval_document` title via `EmbedContentConfig` instead of embedding placeholder text into document vectors |
 | **[open-telemetry/collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** | [#53463](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53463) | Fix concurrent map read/write data race in `StandardFunctionGetter.Get` (`pkg/ottl`) |
+| **[authzed/spicedb](https://github.com/authzed/spicedb)** | [#3529](https://github.com/authzed/spicedb/pull/3529) | Normalize composable schema import paths to slash-separated `fs.FS` paths across platforms in `pkg/schemadsl/compiler` |
 | **[ConduitIO/conduit](https://github.com/ConduitIO/conduit)** | [#3373](https://github.com/ConduitIO/conduit/pull/3373) | Restore deleted `processor.Service` instance on failed DB transaction rollback without re-dispensing plugins |
 | **[pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)** | [#13272](https://github.com/pydantic/pydantic-ai/pull/13272) | Credited for store-side fix ([#12826](https://github.com/pydantic/pydantic-ai/pull/12826)) preventing `ConversationStore.save` from re-storing output-tool history as a new branch every turn |
 | **[OpenCTI-Platform/connectors](https://github.com/OpenCTI-Platform/connectors)** | [#8633](https://github.com/OpenCTI-Platform/connectors/pull/8633) | Bound Shodan indicator search host enrichment and STIX bundle size for playbooks |
@@ -22,9 +24,9 @@ Software and database engineer based in Türkiye. I work mostly with **C#, Pytho
 
 ### Selected Work in Review
 
-- **Databases & Storage Engines:** [duckdb/duckdb](https://github.com/duckdb/duckdb) ([#28853](https://github.com/duckdb/duckdb/pull/28853), [#28837](https://github.com/duckdb/duckdb/pull/28837), [#28554](https://github.com/duckdb/duckdb/pull/28554)) · [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/129979) · [qdrant](https://github.com/qdrant/qdrant/pull/11776) · [chroma](https://github.com/chroma-core/chroma/pull/8050) · [nats-server](https://github.com/nats-io/nats-server/pull/8948)
-- **Distributed Systems & Orchestration:** [Prefect](https://github.com/PrefectHQ/prefect/pull/24125) · [Temporal Go SDK](https://github.com/temporalio/sdk-go/pull/2910) & [API](https://github.com/temporalio/api-go/pull/326) · [Restate](https://github.com/restatedev/restate/pull/6052) · [Inngest](https://github.com/inngest/inngest/pull/5333) · [Dagger](https://github.com/dagger/dagger/pull/15299) · [SpiceDB](https://github.com/authzed/spicedb/pull/3529) · [Capsule](https://github.com/projectcapsule/capsule/pull/2325)
-- **Data Connectors & AI Infrastructure:** [galaxy-io/filament](https://github.com/galaxy-io/filament) ([#832](https://github.com/galaxy-io/filament/pull/832), [#785](https://github.com/galaxy-io/filament/pull/785), [#714](https://github.com/galaxy-io/filament/pull/714)) · [Bifrost](https://github.com/maximhq/bifrost/pull/10597) · [Stagehand](https://github.com/browserbase/stagehand/pull/3605) · [Flagsmith](https://github.com/Flagsmith/flagsmith/pull/9215) · [Grist](https://github.com/gristlabs/grist-core/pull/2828) · [Onyx](https://github.com/onyx-dot-app/onyx/pull/17040)
+- **Databases & Storage Engines:** [duckdb/duckdb](https://github.com/duckdb/duckdb) ([#28853](https://github.com/duckdb/duckdb/pull/28853), [#28837](https://github.com/duckdb/duckdb/pull/28837), [#28554](https://github.com/duckdb/duckdb/pull/28554)) · [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/129979) · [Spice AI](https://github.com/spiceai/spiceai/pull/17178) · [qdrant](https://github.com/qdrant/qdrant/pull/11776) · [chroma](https://github.com/chroma-core/chroma/pull/8050) · [nats-server](https://github.com/nats-io/nats-server/pull/8948)
+- **Distributed Systems & Developer Tooling:** [Fly.io flyctl](https://github.com/superfly/flyctl/pull/5799) · [Bitwarden SDK](https://github.com/bitwarden/sdk-internal/pull/1887) · [Nomic Slang](https://github.com/NomicFoundation/slang/pull/2441) · [Prefect](https://github.com/PrefectHQ/prefect/pull/24125) · [Temporal Go SDK](https://github.com/temporalio/sdk-go/pull/2910) & [API](https://github.com/temporalio/api-go/pull/326) · [Restate](https://github.com/restatedev/restate/pull/6052) · [Inngest](https://github.com/inngest/inngest/pull/5333) · [Dagger](https://github.com/dagger/dagger/pull/15299) · [Capsule](https://github.com/projectcapsule/capsule/pull/2325)
+- **Data Connectors & AI Infrastructure:** [Apify Crawlee](https://github.com/apify/crawlee/pull/4571) · [Causaly zod-validation-error](https://github.com/causaly/zod-validation-error/pull/708) · [galaxy-io/filament](https://github.com/galaxy-io/filament) ([#832](https://github.com/galaxy-io/filament/pull/832), [#785](https://github.com/galaxy-io/filament/pull/785), [#714](https://github.com/galaxy-io/filament/pull/714)) · [Bifrost](https://github.com/maximhq/bifrost/pull/10597) · [Stagehand](https://github.com/browserbase/stagehand/pull/3605) · [Flagsmith](https://github.com/Flagsmith/flagsmith/pull/9215) · [Grist](https://github.com/gristlabs/grist-core/pull/2828) · [Onyx](https://github.com/onyx-dot-app/onyx/pull/17040)
 
 ---
 
