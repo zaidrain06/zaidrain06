@@ -4,6 +4,10 @@ Software and database engineer based in Türkiye. I work mostly with **C#, Pytho
 
 ---
 
+### Open-Source Tooling
+
+- **[pglockvet](https://github.com/zaidrain06/pglockvet)** *(Go)* — Catalog-aware PostgreSQL migration lock analyzer and read-only `pg_catalog` schema health auditor (calibrates DDL lock severity against zero-PII table-size snapshots; detects unindexed foreign keys, invalid/redundant B-Tree indexes, and 32-bit sequence exhaustion; emits `text`, `json`, and `SARIF 2.1.0`).
+
 ### Open Source — Merged & Credited
 
 | Project | PR | Contribution |
