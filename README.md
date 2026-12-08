@@ -36,5 +36,6 @@ Software and database engineer based in Türkiye. I work mostly with **C#, Pytho
 Query engines, analytical databases, storage/WAL internals, and developer tooling.
 
 ### Contact
+- **Portfolio & Case Studies:** [zaidrain06.github.io](https://zaidrain06.github.io)
 - **Email:** omersaidyagmur@gmail.com
 - Open to **B2B backend & database engineering contracts** (async-first workflow via GitHub/Slack, flexible on retainers or per-PR/milestone scopes). Feel free to reach out via email.
