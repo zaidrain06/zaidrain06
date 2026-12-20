@@ -6,7 +6,7 @@ Software and database engineer based in Türkiye. I work mostly with **C#, Pytho
 
 ### Open-Source Tooling
 
-- **[pglockvet](https://github.com/zaidrain06/pglockvet)** *(Go)* — Catalog-aware PostgreSQL migration lock analyzer and read-only `pg_catalog` schema health auditor (calibrates DDL lock severity against zero-PII table-size snapshots; detects unindexed foreign keys, invalid/redundant B-Tree indexes, and 32-bit sequence exhaustion; emits `text`, `json`, and `SARIF 2.1.0`).
+- **[pglockvet](https://github.com/zaidrain06/pglockvet)** *(Go · v0.3.2)* — Catalog-aware PostgreSQL migration lock analyzer (`PG001–PG011`) and read-only `pg_catalog` schema health auditor (`CAT001–CAT006`: unindexed & `int4`/`int8` width-mismatched foreign keys, invalid/redundant B-Tree indexes, and 32-bit sequence exhaustion; emits `text`, `json`, and `SARIF 2.1.0`). Benchmarked and calibrated across **[1,479 real-world migrations](https://dev.to/zaidrain06/i-ran-a-postgres-lock-linter-over-1479-migrations-from-four-open-source-projects-2amm)** from Mattermost, Cal.com, `supabase/postgres`, and Formbricks.
 
 ### Open Source — Merged & Credited
 
