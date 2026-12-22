@@ -6,7 +6,7 @@ Software and database engineer based in Türkiye. I work mostly with **C#, Pytho
 
 ### Open-Source Tooling
 
-- **[pglockvet](https://github.com/zaidrain06/pglockvet)** *(Go · v0.3.2)* — Catalog-aware PostgreSQL migration lock analyzer (`PG001–PG011`) and read-only `pg_catalog` schema health auditor (`CAT001–CAT006`: unindexed & `int4`/`int8` width-mismatched foreign keys, invalid/redundant B-Tree indexes, and 32-bit sequence exhaustion; emits `text`, `json`, and `SARIF 2.1.0`). Benchmarked and calibrated across **[1,479 real-world migrations](https://dev.to/zaidrain06/i-ran-a-postgres-lock-linter-over-1479-migrations-from-four-open-source-projects-2amm)** from Mattermost, Cal.com, `supabase/postgres`, and Formbricks.
+- **[pglockvet](https://github.com/zaidrain06/pglockvet)** *(Go · v0.4.0 · **[Interactive WebAssembly Playground](https://zaidrain06.github.io/pglockvet/)***) — Catalog-aware PostgreSQL migration lock analyzer (`PG001–PG011`), client-side Go→WASM Lock Queue Impact Simulator, and read-only `pg_catalog` schema health auditor (`CAT001–CAT006`: unindexed & `int4`/`int8` width-mismatched foreign keys, invalid/redundant B-Tree indexes, and 32-bit sequence exhaustion; emits `text`, `json`, and `SARIF 2.1.0`). Benchmarked and calibrated across **[1,479 real-world migrations](https://dev.to/zaidrain06/i-ran-a-postgres-lock-linter-over-1479-migrations-from-four-open-source-projects-2amm)** from Mattermost, Cal.com, `supabase/postgres`, and Formbricks.
 
 ### Open Source — Merged & Credited
 
@@ -24,6 +24,7 @@ Software and database engineer based in Türkiye. I work mostly with **C#, Pytho
 | **[projectcapsule/capsule](https://github.com/projectcapsule/capsule)** | [#2325](https://github.com/projectcapsule/capsule/pull/2325) | Key `GlobalTenantResource` generator origins per physical target and migrate legacy SSA `managedFields` owners atomically in place without recreating objects |
 | **[NomicFoundation/slang](https://github.com/NomicFoundation/slang)** | [#2441](https://github.com/NomicFoundation/slang/pull/2441) | Introduce C99 local variable and Yul declarations after their statement in Solidity `>= 0.5.0` binding graph rules so initializers resolve outer shadowed symbols |
 | **[Expensify/App](https://github.com/Expensify/App)** | [#108698](https://github.com/Expensify/App/pull/108698) | Preserve `transactionCount` in `useOriginalReportID` so single-expense bill actions resolve the parent report context |
+| **[superfly/flyctl](https://github.com/superfly/flyctl)** | [#6162](https://github.com/superfly/flyctl/pull/6162) | Credited & authored commit (`34da65cd` from [#5799](https://github.com/superfly/flyctl/pull/5799)) bounding background wireguard/SSH agent logs with 100 MiB single-generation rotation |
 | **[galaxy-io/filament](https://github.com/galaxy-io/filament)** | [#832](https://github.com/galaxy-io/filament/pull/832) | Reap orphaned worker-dispatch runs without false-positive probes, guard shared cgroup CPU delta cursors across overlapping runs, and add CLI stream cancel |
 | **[ConduitIO/conduit](https://github.com/ConduitIO/conduit)** | [#3373](https://github.com/ConduitIO/conduit/pull/3373) | Restore deleted `processor.Service` instance on failed DB transaction rollback without re-dispensing plugins |
 | **[pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)** | [#13272](https://github.com/pydantic/pydantic-ai/pull/13272) | Credited for store-side fix ([#12826](https://github.com/pydantic/pydantic-ai/pull/12826)) preventing `ConversationStore.save` from re-storing output-tool history as a new branch every turn |
@@ -36,8 +37,8 @@ Software and database engineer based in Türkiye. I work mostly with **C#, Pytho
 
 ### Selected Work in Review
 
-- **Databases & Storage Engines:** [duckdb/duckdb](https://github.com/duckdb/duckdb) ([#30385](https://github.com/duckdb/duckdb/pull/30385), [#28837](https://github.com/duckdb/duckdb/pull/28837)) · [qdrant](https://github.com/qdrant/qdrant/pull/11776) · [chroma](https://github.com/chroma-core/chroma/pull/8050) · [nats-server](https://github.com/nats-io/nats-server/pull/8948)
-- **Distributed Systems & Developer Tooling:** [Fly.io flyctl](https://github.com/superfly/flyctl/pull/5799) · [Prefect](https://github.com/PrefectHQ/prefect/pull/24125) · [Temporal Go SDK](https://github.com/temporalio/sdk-go/pull/2910) & [API](https://github.com/temporalio/api-go/pull/326) · [Restate](https://github.com/restatedev/restate/pull/6304) · [Inngest](https://github.com/inngest/inngest/pull/5333) · [Dagger](https://github.com/dagger/dagger/pull/15299)
+- **Databases & Storage Engines:** [duckdb/duckdb](https://github.com/duckdb/duckdb) ([#30385](https://github.com/duckdb/duckdb/pull/30385), [#28837](https://github.com/duckdb/duckdb/pull/28837)) · [chroma](https://github.com/chroma-core/chroma/pull/8050) · [nats-server](https://github.com/nats-io/nats-server/pull/8948)
+- **Distributed Systems & Developer Tooling:** [Prefect](https://github.com/PrefectHQ/prefect/pull/24125) · [Temporal Go SDK](https://github.com/temporalio/sdk-go/pull/2910) & [API](https://github.com/temporalio/api-go/pull/326) · [Restate](https://github.com/restatedev/restate/pull/6304) · [Inngest](https://github.com/inngest/inngest/pull/5333) · [Dagger](https://github.com/dagger/dagger/pull/15299)
 - **Data Connectors & AI Infrastructure:** [Apify Crawlee](https://github.com/apify/crawlee/pull/4571) · [galaxy-io/filament](https://github.com/galaxy-io/filament) ([#785](https://github.com/galaxy-io/filament/pull/785), [#714](https://github.com/galaxy-io/filament/pull/714)) · [Bifrost](https://github.com/maximhq/bifrost/pull/10597) · [Stagehand](https://github.com/browserbase/stagehand/pull/3605) · [Flagsmith](https://github.com/Flagsmith/flagsmith/pull/9215) · [Grist](https://github.com/gristlabs/grist-core/pull/2828) · [Onyx](https://github.com/onyx-dot-app/onyx/pull/17040)
 
 ---
@@ -47,5 +48,6 @@ Query engines, analytical databases, storage/WAL internals, and developer toolin
 
 ### Contact
 - **Portfolio & Case Studies:** [zaidrain06.github.io](https://zaidrain06.github.io)
+- **LinkedIn:** [linkedin.com/in/ömer-said-yağmur](https://www.linkedin.com/in/%C3%B6mer-said-ya%C4%9Fmur-302869435/)
 - **Email:** omersaidyagmur@gmail.com
 - Open to **B2B backend & database engineering contracts** (async-first workflow via GitHub/Slack, flexible on retainers or per-PR/milestone scopes). Feel free to reach out via email.
