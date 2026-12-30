@@ -57,6 +57,6 @@ Query engines, analytical databases, storage/WAL internals, and developer toolin
 
 ### Contact
 - **Portfolio & Case Studies:** [zaidrain06.github.io](https://zaidrain06.github.io)
-- **LinkedIn:** [linkedin.com/in/ömer-said-yağmur](https://www.linkedin.com/in/%C3%B6mer-said-ya%C4%9Fmur-302869435/)
+- **LinkedIn:** [linkedin.com/in/ömer-said-yağmur](https://www.linkedin.com/in/%C3%B6mer-said-ya%C4%9Fmur-802069458/)
 - **Email:** omersaidyagmur@gmail.com
 - Open to **B2B backend & database engineering contracts** (async-first workflow via GitHub/Slack, flexible on retainers or per-PR/milestone scopes). Feel free to reach out via email.
